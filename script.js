@@ -1,6 +1,8 @@
 
-// ReedClaim Biomaterials
-// Website navigation and sidebar functionality
+// ========================================
+// REEDCLAIM BIOMATERIALS
+// Sidebar Navigation
+// ========================================
 
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -9,12 +11,12 @@ document.addEventListener("DOMContentLoaded", function () {
     const overlay = document.getElementById("sidebar-overlay");
     const closeButton = document.getElementById("close-button");
 
-    // Make sure all required elements exist
+    // Stop if the navigation elements are missing.
     if (!menuButton || !sidebar || !overlay || !closeButton) {
         return;
     }
 
-    // Open the navigation menu
+    // Open the sidebar.
     function openMenu() {
         sidebar.classList.add("open");
         overlay.classList.add("active");
@@ -25,7 +27,7 @@ document.addEventListener("DOMContentLoaded", function () {
         document.body.classList.add("menu-open");
     }
 
-    // Close the navigation menu
+    // Close the sidebar.
     function closeMenu() {
         sidebar.classList.remove("open");
         overlay.classList.remove("active");
@@ -36,23 +38,23 @@ document.addEventListener("DOMContentLoaded", function () {
         document.body.classList.remove("menu-open");
     }
 
-    // Open menu when hamburger button is clicked
+    // Hamburger button.
     menuButton.addEventListener("click", openMenu);
 
-    // Close menu when X button is clicked
+    // X button.
     closeButton.addEventListener("click", closeMenu);
 
-    // Close menu when the dark overlay is clicked
+    // Click outside the sidebar.
     overlay.addEventListener("click", closeMenu);
 
-    // Close menu when Escape key is pressed
+    // Escape key.
     document.addEventListener("keydown", function (event) {
         if (event.key === "Escape") {
             closeMenu();
         }
     });
 
-    // Close menu after selecting a navigation link
+    // Close after selecting a navigation link.
     const navigationLinks = sidebar.querySelectorAll("a");
 
     navigationLinks.forEach(function (link) {
