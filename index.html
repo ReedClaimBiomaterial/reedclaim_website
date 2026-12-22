@@ -1,561 +1,155 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="ReedClaim Biomaterials explores new possibilities in sustainable material development.">
     <title>ReedClaim Biomaterials | Turning Invasive into Innovative</title>
-
-    <meta name="description" content="ReedClaim Biomaterials explores innovative material possibilities inspired by invasive plant species and environmental challenges.">
-
     <link rel="stylesheet" href="styles.css">
-
-    <style>
-        /* HOMEPAGE */
-
-        .home-intro {
-            padding: 85px 8%;
-            background: #f5f7f1;
-        }
-
-        .home-intro-inner {
-            max-width: 1100px;
-            margin: auto;
-        }
-
-        .home-eyebrow {
-            color: #66816a;
-            font-size: 0.8rem;
-            font-weight: 700;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            margin-bottom: 18px;
-        }
-
-        .home-intro h1 {
-            color: #243d30;
-            font-size: clamp(2.7rem, 6vw, 5rem);
-            line-height: 1.08;
-            max-width: 850px;
-            margin-bottom: 24px;
-        }
-
-        .home-intro h1 span {
-            color: #78936d;
-        }
-
-        .home-description {
-            color: #59685d;
-            font-size: 1.1rem;
-            line-height: 1.8;
-            max-width: 650px;
-            margin-bottom: 32px;
-        }
-
-        .home-button {
-            display: inline-block;
-            padding: 14px 25px;
-            background: #345642;
-            color: white;
-            text-decoration: none;
-            border-radius: 4px;
-            font-size: 0.9rem;
-            transition: background 0.25s ease;
-        }
-
-        .home-button:hover {
-            background: #203b2b;
-        }
-
-        .home-section {
-            padding: 85px 8%;
-        }
-
-        .home-section-inner {
-            max-width: 1150px;
-            margin: auto;
-        }
-
-        .home-section-heading {
-            margin-bottom: 38px;
-        }
-
-        .home-section-heading .home-eyebrow {
-            margin-bottom: 12px;
-        }
-
-        .home-section-heading h2 {
-            color: #263d30;
-            font-size: clamp(2rem, 4vw, 3rem);
-            margin-bottom: 14px;
-        }
-
-        .home-section-heading p {
-            color: #68736a;
-            line-height: 1.7;
-            max-width: 650px;
-        }
-
-        .home-card-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 22px;
-        }
-
-        .home-card {
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            min-height: 230px;
-            padding: 32px;
-            background: #f5f7f1;
-            border: 1px solid #e3e9df;
-            border-radius: 6px;
-            text-decoration: none;
-            transition: transform 0.25s ease,
-                        box-shadow 0.25s ease,
-                        background 0.25s ease;
-        }
-
-        .home-card:hover {
-            transform: translateY(-5px);
-            background: #edf2e9;
-            box-shadow: 0 12px 28px rgba(35, 58, 43, 0.09);
-        }
-
-        .home-card-number {
-            color: #82977c;
-            font-size: 0.8rem;
-            letter-spacing: 2px;
-            margin-bottom: 25px;
-        }
-
-        .home-card h3 {
-            color: #2b4434;
-            font-size: 1.5rem;
-            margin-bottom: 12px;
-        }
-
-        .home-card p {
-            color: #68736a;
-            line-height: 1.7;
-            font-size: 0.95rem;
-        }
-
-        .home-card-arrow {
-            color: #55775a;
-            font-size: 1.4rem;
-            margin-top: 25px;
-        }
-
-        .home-contact {
-            background: #2e4937;
-            color: white;
-        }
-
-        .home-contact .home-eyebrow {
-            color: #b9cbb5;
-        }
-
-        .home-contact h2 {
-            color: white;
-        }
-
-        .home-contact p {
-            color: #d8e2d5;
-            max-width: 650px;
-            line-height: 1.8;
-            margin-bottom: 28px;
-        }
-
-        .home-contact .home-button {
-            background: #e7eee2;
-            color: #294331;
-        }
-
-        .home-contact .home-button:hover {
-            background: white;
-        }
-
-        @media (max-width: 650px) {
-            .home-intro,
-            .home-section {
-                padding: 60px 7%;
-            }
-
-            .home-card-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .home-card {
-                min-height: 190px;
-            }
-        }
-    </style>
 </head>
-
 <body>
 
-    <!-- HEADER -->
+<header class="site-header">
+    <a href="index.html" class="logo">
+        <span>REEDCLAIM</span>
+        <span>BIOMATERIALS</span>
+    </a>
+    <button class="menu-button" id="menu-button"
+        aria-label="Open navigation menu" aria-expanded="false"
+        aria-controls="sidebar">
+        <span></span><span></span><span></span>
+    </button>
+</header>
 
-    <header class="site-header" id="home">
+<div class="sidebar-overlay" id="sidebar-overlay"></div>
 
-        <a href="index.html" class="logo">
-            <span>REEDCLAIM</span>
-            <span>BIOMATERIALS</span>
-        </a>
+<aside class="sidebar" id="sidebar" aria-hidden="true">
+    <button class="close-button" id="close-button" aria-label="Close menu">&times;</button>
+    <nav class="sidebar-nav">
+        <a href="index.html">Home</a>
 
-        <button
-            class="menu-button"
-            id="menu-button"
-            aria-label="Open navigation menu"
-            aria-expanded="false"
-            aria-controls="sidebar">
-
-            <span></span>
-            <span></span>
-            <span></span>
-
-        </button>
-
-    </header>
-
-
-    <!-- SIDEBAR OVERLAY -->
-
-    <div class="sidebar-overlay" id="sidebar-overlay"></div>
-
-
-    <!-- SIDEBAR NAVIGATION -->
-
-    <aside class="sidebar" id="sidebar" aria-hidden="true">
-
-        <button
-            class="close-button"
-            id="close-button"
-            aria-label="Close navigation menu">
-
-            &times;
-
-        </button>
-
-        <nav class="sidebar-navigation">
-
-            <a href="index.html" class="sidebar-link">
-                Home
-            </a>
-
-
-            <details class="sidebar-group">
-
-                <summary>Our Project</summary>
-
-                <div class="sidebar-submenu">
-                    <a href="mission.html">Our Mission</a>
-                    <a href="challenge.html">The Challenge</a>
-                    <a href="innovation.html">Our Innovation</a>
-                    <a href="approach.html">Our Approach</a>
-                </div>
-
-            </details>
-
-
-            <details class="sidebar-group">
-
-                <summary>Research</summary>
-
-                <div class="sidebar-submenu">
-                    <a href="research.html">Research Overview</a>
-                    <a href="materials.html">Materials Exploration</a>
-                    <a href="progress.html">Development Process</a>
-                </div>
-
-            </details>
-
-
-            <details class="sidebar-group">
-
-                <summary>Our Team</summary>
-
-                <div class="sidebar-submenu">
-                    <a href="team.html">Who We Are</a>
-                    <a href="achievements.html">Achievements</a>
-                </div>
-
-            </details>
-
-
-            <details class="sidebar-group">
-
-                <summary>Our Impact</summary>
-
-                <div class="sidebar-submenu">
-                    <a href="impact.html">Environmental Context</a>
-                    <a href="future.html">Future Possibilities</a>
-                </div>
-
-            </details>
-
-
-            <a href="updates.html" class="sidebar-link">
-                News &amp; Updates
-            </a>
-
-            <a href="gallery.html" class="sidebar-link">
-                Gallery
-            </a>
-
-            <a href="contact.html" class="sidebar-link">
-                Contact
-            </a>
-
-        </nav>
-
-    </aside>
-
-
-    <!-- MAIN CONTENT -->
-
-    <main>
-
-        <!-- HERO SECTION -->
-
-        <section class="home-intro">
-
-            <div class="home-intro-inner">
-
-                <p class="home-eyebrow">
-                    RESEARCH · MATERIALS · ENVIRONMENT
-                </p>
-
-                <h1>
-                    Turning Invasive<br>
-                    into <span>Innovative.</span>
-                </h1>
-
-                <p class="home-description">
-                    Exploring new possibilities in biomaterials
-                    through research, experimentation, and a
-                    fresh perspective on environmental challenges.
-                </p>
-
-                <a href="mission.html" class="home-button">
-                    Discover Our Mission
-                </a>
-
+        <details>
+            <summary>Our Project</summary>
+            <div class="submenu">
+                <a href="mission.html">Our Mission</a>
+                <a href="challenge.html">The Challenge</a>
+                <a href="innovation.html">Our Innovation</a>
+                <a href="approach.html">Our Approach</a>
             </div>
+        </details>
 
-        </section>
-
-
-        <!-- PROJECT OVERVIEW -->
-
-        <section class="home-section">
-
-            <div class="home-section-inner">
-
-                <div class="home-section-heading">
-
-                    <p class="home-eyebrow">
-                        GET TO KNOW REEDCLAIM
-                    </p>
-
-                    <h2>
-                        Exploring New Possibilities
-                    </h2>
-
-                    <p>
-                        Learn about the ideas, challenges, and
-                        research that shape ReedClaim Biomaterials.
-                    </p>
-
-                </div>
-
-
-                <div class="home-card-grid">
-
-                    <!-- OUR MISSION -->
-
-                    <a href="mission.html" class="home-card">
-
-                        <div>
-                            <p class="home-card-number">
-                                01 / OUR PURPOSE
-                            </p>
-
-                            <h3>Our Mission</h3>
-
-                            <p>
-                                Discover the purpose behind ReedClaim
-                                and the direction guiding our work.
-                            </p>
-                        </div>
-
-                        <span class="home-card-arrow">
-                            →
-                        </span>
-
-                    </a>
-
-
-                    <!-- THE CHALLENGE -->
-
-                    <a href="challenge.html" class="home-card">
-
-                        <div>
-                            <p class="home-card-number">
-                                02 / THE PROBLEM
-                            </p>
-
-                            <h3>The Challenge</h3>
-
-                            <p>
-                                Explore the environmental and
-                                material-related challenges that
-                                inspired our project.
-                            </p>
-                        </div>
-
-                        <span class="home-card-arrow">
-                            →
-                        </span>
-
-                    </a>
-
-
-                    <!-- OUR INNOVATION -->
-
-                    <a href="innovation.html" class="home-card">
-
-                        <div>
-                            <p class="home-card-number">
-                                03 / OUR IDEAS
-                            </p>
-
-                            <h3>Our Innovation</h3>
-
-                            <p>
-                                Learn about the concept behind
-                                our developing biomaterial research.
-                            </p>
-                        </div>
-
-                        <span class="home-card-arrow">
-                            →
-                        </span>
-
-                    </a>
-
-
-                    <!-- OUR APPROACH -->
-
-                    <a href="approach.html" class="home-card">
-
-                        <div>
-                            <p class="home-card-number">
-                                04 / OUR PROCESS
-                            </p>
-
-                            <h3>Our Approach</h3>
-
-                            <p>
-                                Explore how research, experimentation,
-                                and collaboration contribute to
-                                our development process.
-                            </p>
-                        </div>
-
-                        <span class="home-card-arrow">
-                            →
-                        </span>
-
-                    </a>
-
-                </div>
-
+        <details>
+            <summary>Research</summary>
+            <div class="submenu">
+                <a href="research.html">Research Overview</a>
+                <a href="materials.html">Materials Exploration</a>
+                <a href="progress.html">Development Process</a>
             </div>
+        </details>
 
-        </section>
-
-
-        <!-- CONTACT PREVIEW -->
-
-        <section class="home-section home-contact">
-
-            <div class="home-section-inner">
-
-                <p class="home-eyebrow">
-                    CONNECT WITH US
-                </p>
-
-                <h2>
-                    Let's Explore What's Possible.
-                </h2>
-
-                <p>
-                    Interested in our work, potential collaborations,
-                    or learning more about ReedClaim Biomaterials?
-                    We welcome opportunities to connect.
-                </p>
-
-                <a href="contact.html" class="home-button">
-                    Get in Touch
-                </a>
-
+        <details>
+            <summary>Our Team</summary>
+            <div class="submenu">
+                <a href="team.html">Who We Are</a>
+                <a href="achievements.html">Achievements</a>
             </div>
+        </details>
 
-        </section>
-
-    </main>
-
-
-    <!-- FOOTER -->
-
-    <footer class="site-footer">
-
-        <div class="footer-content">
-
-            <div class="footer-brand">
-
-                <h2>REEDCLAIM BIOMATERIALS</h2>
-
-                <p>
-                    Turning Invasive into Innovative.
-                </p>
-
+        <details>
+            <summary>Our Impact</summary>
+            <div class="submenu">
+                <a href="impact.html">Environmental Context</a>
+                <a href="future.html">Future Possibilities</a>
             </div>
+        </details>
 
+        <a href="updates.html">News & Updates</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</aside>
 
-            <div class="footer-links">
-
-                <a href="index.html">Home</a>
-                <a href="mission.html">Our Project</a>
-                <a href="research.html">Research</a>
-                <a href="team.html">Our Team</a>
-                <a href="contact.html">Contact</a>
-
-            </div>
-
-
-            <div class="footer-bottom">
-
-                <p>
-                  CR
-                </p>
-
-            </div>
-
+<main>
+    <section class="home-intro">
+        <div class="home-intro-inner">
+            <p class="eyebrow">MATERIALS SCIENCE · ENVIRONMENTAL INNOVATION</p>
+            <h1>Turning Invasive <span>into Innovative.</span></h1>
+            <p class="home-description">
+                Exploring the possibilities of transforming an
+                environmental challenge into an opportunity for
+                material innovation.
+            </p>
+            <a href="mission.html" class="primary-button">Discover Our Mission</a>
         </div>
+    </section>
 
-    </footer>
+    <section class="home-section">
+        <div class="home-section-inner">
+            <div class="home-section-heading">
+                <p class="eyebrow">GET TO KNOW REEDCLAIM</p>
+                <h2>Innovation begins with a different perspective.</h2>
+                <p>Explore the ideas, questions, and research behind our project.</p>
+            </div>
 
+            <div class="home-card-grid">
+                <a href="mission.html" class="home-card">
+                    <span class="home-card-number">01</span>
+                    <h3>Our Mission</h3>
+                    <p>Discover the purpose and vision driving ReedClaim.</p>
+                    <span class="home-card-arrow">Explore &rarr;</span>
+                </a>
 
-    <!-- JAVASCRIPT -->
+                <a href="challenge.html" class="home-card">
+                    <span class="home-card-number">02</span>
+                    <h3>The Challenge</h3>
+                    <p>Understand the environmental context that inspired our work.</p>
+                    <span class="home-card-arrow">Explore &rarr;</span>
+                </a>
 
-    <script src="script.js"></script>
+                <a href="innovation.html" class="home-card">
+                    <span class="home-card-number">03</span>
+                    <h3>Our Innovation</h3>
+                    <p>Learn about the material concept we're investigating.</p>
+                    <span class="home-card-arrow">Explore &rarr;</span>
+                </a>
 
+                <a href="approach.html" class="home-card">
+                    <span class="home-card-number">04</span>
+                    <h3>Our Approach</h3>
+                    <p>See how research and experimentation guide our development.</p>
+                    <span class="home-card-arrow">Explore &rarr;</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-contact">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Interested in what we're exploring?</h2>
+        <p>We welcome opportunities to connect with researchers, environmental organizations, and potential collaborators.</p>
+        <a href="contact.html" class="primary-button">Get in Touch</a>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <div class="footer-brand">
+            <h3>REEDCLAIM</h3>
+            <p>Turning Invasive into Innovative.</p>
+        </div>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="research.html">Research</a>
+            <a href="team.html">Our Team</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>CR</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
-
 </html>
