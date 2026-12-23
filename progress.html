@@ -11,64 +11,64 @@
 <body>
 
     <header class="site-header">
-        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">
-            ☰
-        </button>
+    <a href="index.html" class="logo">
+        <span>REEDCLAIM</span>
+        <span>BIOMATERIALS</span>
+    </a>
+    <button class="menu-button" id="menu-button"
+        aria-label="Open navigation menu" aria-expanded="false"
+        aria-controls="sidebar">
+        <span></span><span></span><span></span>
+    </button>
+</header>
 
-        <a href="index.html" class="logo">
-            <span class="logo-mark">CR</span>
-            <span class="logo-text">ReedClaim Biomaterials</span>
-        </a>
-    </header>
+<div class="sidebar-overlay" id="sidebar-overlay"></div>
 
-    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+<aside class="sidebar" id="sidebar" aria-hidden="true">
+    <button class="close-button" id="close-button" aria-label="Close menu">&times;</button>
+    <nav class="sidebar-nav">
+        <a href="index.html">Home</a>
 
-    <aside class="sidebar" id="sidebar">
-        <nav class="sidebar-nav">
+        <details>
+            <summary>Our Project</summary>
+            <div class="submenu">
+                <a href="mission.html">Our Mission</a>
+                <a href="challenge.html">The Challenge</a>
+                <a href="innovation.html">Our Innovation</a>
+                <a href="approach.html">Our Approach</a>
+            </div>
+        </details>
 
-            <a href="index.html">Home</a>
+        <details open>
+            <summary>Research</summary>
+            <div class="submenu">
+                <a href="research.html">Research Overview</a>
+                <a href="materials.html">Materials Exploration</a>
+                <a href="progress.html">Development Process</a>
+            </div>
+        </details>
 
-            <details class="nav-group">
-                <summary>Our Project</summary>
-                <div class="submenu">
-                    <a href="mission.html">Our Mission</a>
-                    <a href="challenge.html">The Challenge</a>
-                    <a href="innovation.html">Our Innovation</a>
-                    <a href="approach.html">Our Approach</a>
-                </div>
-            </details>
+        <details>
+            <summary>Our Team</summary>
+            <div class="submenu">
+                <a href="team.html">Who We Are</a>
+                <a href="achievements.html">Achievements</a>
+            </div>
+        </details>
 
-            <details class="nav-group" open>
-                <summary>Research</summary>
-                <div class="submenu">
-                    <a href="research.html">Research Overview</a>
-                    <a href="materials.html">Materials Exploration</a>
-                    <a href="progress.html" class="active">Development Process</a>
-                </div>
-            </details>
+        <details>
+            <summary>Our Impact</summary>
+            <div class="submenu">
+                <a href="impact.html">Environmental Context</a>
+                <a href="future.html">Future Possibilities</a>
+            </div>
+        </details>
 
-            <details class="nav-group">
-                <summary>Our Team</summary>
-                <div class="submenu">
-                    <a href="team.html">Who We Are</a>
-                    <a href="achievements.html">Achievements</a>
-                </div>
-            </details>
-
-            <details class="nav-group">
-                <summary>Our Impact</summary>
-                <div class="submenu">
-                    <a href="impact.html">Environmental Context</a>
-                    <a href="future.html">Future Possibilities</a>
-                </div>
-            </details>
-
-            <a href="updates.html">News & Updates</a>
-            <a href="gallery.html">Gallery</a>
-            <a href="contact.html">Contact</a>
-
-        </nav>
-    </aside>
+        <a href="updates.html">News & Updates</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</aside>
 
     <main class="page-content">
 
